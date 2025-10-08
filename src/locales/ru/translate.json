@@ -1,0 +1,20 @@
+{
+  "ro'yhatdan o'tish": "Регистрация",
+  "kirish": "Войти",
+  "chiqishToast": "Вы успешно вышли",
+  "chiqishyakunlanmadi": "He удалось выйти",
+  "til o'zgartirildi": "Язык успешно изменён",
+  "ikki xil parol": "Пароли не совпадают!",
+  "orqaga": "Назад",
+  "uzbIqtibos": "Напишите цитату на узбекском:",
+  "engIqtibos": "Напишите цитату на английском:",
+  "rusIqtibos": "Напишите цитату на русском:",
+  "iqtibosCreator": "Автор цитаты:",
+  "createQuote": "Создать",
+  "creatorName": "Автор",
+  "ruschaQuote": "Русская цитата",
+  "engchaQuote": "Английская цитата",
+  "uzbchaIqtibos": "Узбекская цитата",
+  "yangiiqtibosqosh": "Добавить новую цитату +"
+
+}

@@ -1,0 +1,22 @@
+{
+  "ro'yhatdan o'tish": "Sign Up",
+  "kirish": "Sign In",
+  "chiqishToast": "Logout succesfully",
+  "chiqishyakunlanmadi": "Log out",
+  "til o'zgartirildi": "Language changed successfully",
+  "ikki xil parol": "Passwords do not match!",
+  "orqaga": "Back",
+  "uzbIqtibos": "Write the quote in Uzbek:",
+  "engIqtibos": "Write the quote in English:",
+  "rusIqtibos": "Write the quote in Russian:",
+  "iqtibosCreator": "Quote author:",
+  "createQuote": "Create",
+  "creatorName": "Author",
+  "ruschaQuote": "Russian quote",
+"engchaQuote": "English quote",
+"uzbchaIqtibos": "Uzbek quote",
+"yangiiqtibosqosh": "Add new quote +"
+
+
+
+}
