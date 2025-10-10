@@ -121,8 +121,12 @@ function QuotesList() {
                     <p>{quote.author}</p>
 
                     <button
-                      onClick={() => handleLiked(quote.id)}
-                      className="btn absolute top-2 right-2"
+                      onClick={(e) => {
+                        e.preventDefault();
+                        e.stopPropagation();
+                        handleLiked(quote.id);
+                      }}
+                      className="btn absolute top-2 right-2 z-10"
                     >
                       <span>
                         {state.likedQuotes.includes(quote.id) ? (
