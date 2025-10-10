@@ -75,10 +75,7 @@ function Login() {
             />
           </div>
 
-          <Link
-            className="text-sm text-blue-400 underline"
-            to="/signup"
-          >
+          <Link className="text-sm text-blue-400 underline" to="/signup">
             {t("ro'yhatdan o'tish")}
           </Link>
 

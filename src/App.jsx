@@ -5,25 +5,27 @@ import { auth } from "./firebase/firebase.config";
 import { mainContext } from "./context/MainContext";
 
 function App() {
-  const {
-    state: { isAuth },
-    dispatch,
-  } = useContext(mainContext);
+  const { state, dispatch } = useContext(mainContext);
 
   useEffect(() => {
     onAuthStateChanged(auth, (user) => {
       if (user) {
         dispatch({ type: "LOGIN", payload: user });
       } else {
+        dispatch({ type: "LOGOUT" });
       }
     });
   }, []);
 
-  return (
-    <>
-      <Routes />
-    </>
-  );
+  if (!state.isAuth) {
+    return (
+      <div className="flex h-screen w-screen justify-center items-center">
+        <span className="loading loading-spinner loading-xl"></span>
+      </div>
+    );
+  }
+
+  return <>{state.isAuth && <Routes />}</>;
 }
 
 export default App;

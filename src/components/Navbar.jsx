@@ -1,4 +1,4 @@
-import React, { useContext, useState } from "react";
+import React, { useContext, useEffect, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { Link, Navigate } from "react-router-dom";
 import { mainContext } from "../context/MainContext";
@@ -24,7 +24,8 @@ const languages = [
   },
 ];
 
-function Navbar() {
+function Navbar({ setNavbarHeight }) {
+  const navbarRef = useRef();
   const [theme, setTheme] = useState(localStorage.getItem("theme") || "light");
   const {
     state: { userInfo },
@@ -57,12 +58,18 @@ function Navbar() {
     });
   };
 
+  useEffect(() => {
+    setNavbarHeight(navbarRef.current.clientHeight);
+  }, []);
   return (
-    <div className="navbar bg-gray-900 shadow-sm">
+    <div
+      ref={navbarRef}
+      className="navbar bg-base-100 shadow-sm fixed top-0 left-0 z-20"
+    >
       <div className="container flex justify-between items-center">
         <Link className="btn btn-ghost text-xl" to="/">
           <img src="/quote.png" alt="site logo" width={24} height={24} />
-          <span>Quotes</span>
+          <span>QUOTES</span>
         </Link>
 
         <div className="flex items-center gap-4">
