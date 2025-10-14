@@ -16,8 +16,11 @@
 "engchaQuote": "English quote",
 "uzbchaIqtibos": "Uzbek quote",
 "yangiiqtibosqosh": "Add new quote +",
-"welcome": "Welcome to the website"
-
+"welcome": "Welcome to the website",
+"javobHa": "Yes",
+"javobYoq": "No",
+"o'chirishmi": "Delete",
+"rostdanO'chirish": "Are you sure you want to delete?"
 
 
 }

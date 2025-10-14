@@ -3,6 +3,7 @@ import { useParams, useNavigate } from "react-router-dom";
 import { BASE_URL } from "../constants/variables";
 import toast from "react-hot-toast";
 import { mainContext } from "../context/MainContext";
+import { t } from "i18next";
 
 function Quote() {
   const { id: paramsId } = useParams();
@@ -42,17 +43,17 @@ function Quote() {
   }, [paramsId]);
 
   return (
-    <div className="min-h-screen flex justify-center items-center bg-[#f9f9f9] px-4">
+    <div className="min-h-screen w-full flex justify-center items-center bg-[#f9f9f9] px-4">
       {data && (
         <div className="bg-white p-10 rounded-xl shadow-md text-center w-full max-w-[600px] border border-gray-200">
           <p className="text-gray-700 mb-1 text-sm tracking-wide uppercase">
             Muallif
           </p>
           <p className="text-gray-900 italic text-base font-medium mb-4">
-            {data.author?.uz || data.author?.en || data.author?.ru}
+            {data.author}
           </p>
 
-          <h2 className="text-xl text-gray-800 leading-relaxed mb-6">
+          <h2 className="text-xl text-gray-800 mb-6">
             “{data.text?.uz || data.text?.en || data.text?.ru}”
           </h2>
 
@@ -78,29 +79,29 @@ function Quote() {
               onClick={() => setShowModal(true)}
               className="bg-red-500 text-white w-full py-2.5 rounded-md font-medium"
             >
-              O‘chirish
+              {t("o'chirishmi")}
             </button>
           )}
         </div>
       )}
       {showModal && (
-        <div className="fixed inset-0 flex justify-center items-center bg-black/40">
+        <div className="fixed flex justify-center items-center bg-black/40">
           <div className="bg-white p-6 rounded-xl shadow-md w-[300px] text-center border border-gray-200">
             <h3 className="text-base text-gray-800 font-medium mb-5">
-              Rostdan ham o‘chirmoqchimisiz?
+              {t("rostdanO'chirish")}
             </h3>
             <div className="flex justify-center gap-3">
               <button
                 onClick={handleDelete}
                 className="bg-red-500 text-white px-4 py-2 rounded-md font-medium "
               >
-                Ha
+                {t("javobHa")}
               </button>
               <button
                 onClick={() => setShowModal(false)}
                 className="bg-gray-200 text-gray-700 px-4 py-2 rounded-md font-medium "
               >
-                Yo‘q
+                {t("javobYoq")}
               </button>
             </div>
           </div>

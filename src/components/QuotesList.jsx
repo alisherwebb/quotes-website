@@ -2,7 +2,8 @@ import React, { useContext, useEffect, useState } from "react";
 import useGetData from "../hooks/useGetData";
 import { useTranslation } from "react-i18next";
 import { Link } from "react-router-dom";
-import { BiLike, BiSolidLike } from "react-icons/bi";
+import { FaHeart, FaRegHeart } from "react-icons/fa";
+
 import { mainContext } from "../context/MainContext";
 import toast from "react-hot-toast";
 import { BASE_URL } from "../constants/variables";
@@ -130,9 +131,9 @@ function QuotesList() {
                     >
                       <span>
                         {state.likedQuotes.includes(quote.id) ? (
-                          <BiSolidLike className="text-xl" />
+                          <FaHeart className="text-xl" />
                         ) : (
-                          <BiLike className="text-xl" />
+                          <FaRegHeart className="text-xl" />
                         )}
                       </span>
                       <span>{quote.likes}</span>
